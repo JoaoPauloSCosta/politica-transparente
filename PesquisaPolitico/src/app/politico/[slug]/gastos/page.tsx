@@ -20,7 +20,7 @@ import { SectionCard } from "@/components/domain/SectionCard";
 import { Select } from "@/components/ui/Select";
 import { Input } from "@/components/ui/Input";
 
-export default function GastosParlamentaresPage({ params }: { params: { slug: string } }) {
+export default function GastosParlamentaresPage() {
   // Mock Data
   const mockPolitico = {
     name: "Luiz Inácio Lula da Silva",
@@ -215,7 +215,7 @@ export default function GastosParlamentaresPage({ params }: { params: { slug: st
               Analisando os dados deste ano, <strong className="text-white font-bold">41%</strong> do total gasto foi alocado em transporte, principalmente nos meses de março e setembro.
             </p>
             <p className="text-sm text-slate-300 leading-relaxed mb-auto relative z-10 font-medium">
-              O fornecedor mais frequente é <strong className="text-white font-bold">'Transportes Silva LTDA'</strong>, representando 26% das notas emitidas. Existe um pico incomum no mês de junho que pode merecer verificação adicional.
+              O fornecedor mais frequente é <strong className="text-white font-bold">&apos;Transportes Silva LTDA&apos;</strong>, representando 26% das notas emitidas. Existe um pico incomum no mês de junho que pode merecer verificação adicional.
             </p>
             <Button className="w-full mt-8 bg-white text-[#1a1f33] hover:bg-slate-100 font-bold shadow-md relative z-10 py-6">
               Gerar Relatório Detalhado

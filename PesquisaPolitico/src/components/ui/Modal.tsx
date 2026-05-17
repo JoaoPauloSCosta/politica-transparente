@@ -1,7 +1,7 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
 import { XMarkIcon } from "@heroicons/react/24/outline"
-import { Button } from "./Button"
+
 
 interface ModalProps {
   isOpen: boolean;

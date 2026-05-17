@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react"
-import { cn } from "@/lib/utils"
+
 import { CheckCircleIcon, XCircleIcon, InformationCircleIcon, ExclamationTriangleIcon, XMarkIcon } from "@heroicons/react/24/outline"
 
 export type ToastType = "success" | "error" | "info" | "warning";

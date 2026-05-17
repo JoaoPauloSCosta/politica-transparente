@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/Button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/Tabs";
 import { SectionCard } from "@/components/domain/SectionCard";
 
-export default function PoliticoPerfilPage({ params }: { params: { slug: string } }) {
+export default function PoliticoPerfilPage() {
   // Mock data for the profile layout
   const mockProfile = {
     name: "Luiz Inácio Lula da Silva",
